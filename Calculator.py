@@ -1,4 +1,4 @@
-import art
+import art_calculator
 
 def add(n1, n2):
     return n1 + n2
@@ -57,4 +57,5 @@ while True:
         result = operations[operation](number, next_num)
 
         print(f"{number} {operation} {next_num} = {result}")
+
         option = input(f"Type 'y' to continue calculating with {result}, or type 'n' to start a new calculation: ").lower()
